@@ -28,8 +28,14 @@ Profile Page: On clicking the profile button, one can access his profile and edi
 Added login page UI  view, button,labels,field view elements, constraints, connections,gradient view, Lottie animation viewing resgister. view and some code.
 ---
 ### **Navigation controller**
-* In the login page added navigation controller  from login page to sign up page. 
+* In the login page added navigation controller from login page to sign up page. 
 * Added tab bar controller.
 * Created multiple MVCs. 
 * Integrated firebase.
+---
+### **My Tournament**
+* added custom view
+* My tournament screen vc
+* Created scroll view ,segment controls
+* Implemented create tournament with eureka
 ---
